@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BachatPulse logo">
+  <rect width="64" height="64" rx="16" fill="#047857"/>
+  <path d="M18 22h28a4 4 0 0 1 4 4v4a4 4 0 0 0 0 8v4a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4v-4a4 4 0 0 0 0-8v-4a4 4 0 0 1 4-4z" fill="#FFFDF7"/>
+  <line x1="27" y1="22" x2="27" y2="46" stroke="#D97706" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <circle cx="38" cy="30" r="2.6" fill="#047857"/>
+  <circle cx="43" cy="38" r="2.6" fill="#D97706"/>
+  <line x1="36.5" y1="39.5" x2="44.5" y2="28.5" stroke="#112A22" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
